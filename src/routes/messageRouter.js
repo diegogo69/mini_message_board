@@ -24,9 +24,7 @@ messageRouter
       throw new CustomBadRequestError("Both user and text are required");
     }
 
-    console.log(`New message from ${user}: ${text}`);
     await addMessage({ user, text });
-    console.log("Message added successfully");
 
     res.redirect("/");
   });
