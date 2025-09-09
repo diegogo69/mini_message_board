@@ -1,0 +1,27 @@
+{
+  "name": "mini_message_board",
+  "version": "1.0.0",
+  "description": "Mini message board app built in NodeJS as part of The Odin Project curriculum",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node src/server.js",
+    "dev": "node --watch --env-file=.env src/app.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/diegogo69/mini_message_board.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/diegogo69/mini_message_board/issues"
+  },
+  "homepage": "https://github.com/diegogo69/mini_message_board#readme",
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^5.1.0"
+  }
+}
