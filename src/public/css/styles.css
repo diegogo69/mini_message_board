@@ -1,0 +1,151 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  color-scheme: light dark;
+
+  --white: #fafafa;
+  --black: #18181b;
+  --front-color: var(--white);
+  --back-color: var(--black);
+  --shadow: rgba(0, 0, 0, 0.8);
+  --primary: #0284c7;
+  --success: #4ade80;
+  --danger: #ef4444;
+
+  color: var(--front-color);
+  background-color: var(--back-color);
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --front-color: var(--black);
+    --back-color: var(--white);
+    --shadow: rgba(0, 0, 0, 0.2);
+  }
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+  padding: .5rem 1rem;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: .5rem 1rem;
+  box-shadow: 0 0 3px var(--shadow)
+}
+
+header>h1 {
+  font-size: 1.1rem;
+}
+
+header>nav>ul {
+  list-style: none;
+  display: flex;
+  gap: 0.2rem;
+  justify-content: center;
+}
+
+header>nav>ul>li>a {
+  display: block;
+  padding: .2rem .4rem;
+  text-decoration: none;
+  color: var(--front-color);
+}
+
+footer {
+  padding: 1rem;
+  text-align: center;
+}
+
+section#messages {
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+section#messages ul.messages-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+}
+
+section#messages .message-item button,
+section#messages .messages-header button,
+section#message .message-header button {
+  cursor: pointer;
+  border: none;
+  box-shadow: 1px 1px 3px  var(--shadow);
+  border-radius: .2rem;
+}
+
+section#messages .messages-header,
+section#message .message-header {
+  display: flex;
+  justify-content: space-between;
+}
+
+section#messages .messages-header button,
+section#message .message-header button {
+  padding: 0.2rem .4rem;
+  color: #fff;
+  background-color: var(--primary);
+  font-weight: 900;
+}
+
+section#messages .message-item {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.5rem 0;
+}
+
+section#messages .message-item+.message-item {
+  border-top: 2px solid var(--front-color)
+}
+
+section#messages .message-item button {
+  padding: 0.1rem 0.2rem;
+  background-color: var(--white);
+  color: var(--black);
+  font-size: .9rem;
+}
+
+section#messages .message-item button > a,
+section#messages .messages-header button > a,
+section#message .message-header button > a {
+  text-decoration: none;
+  color: inherit;
+}
+
+section#message {
+  padding: 1rem;
+}
+
+section#message .message-content {
+  padding: 1rem 0;
+  display: flex; 
+  flex-direction: column;
+  gap: .5rem;
+}
+
+section#message .message-content > p {
+  padding: 0 0 0 1rem;
+}
+
+section#message .message-header button {
+  background-color: var(--white);
+  color: var(--black);
+}

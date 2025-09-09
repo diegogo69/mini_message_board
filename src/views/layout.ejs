@@ -3,14 +3,18 @@
 
 <head>
   <meta charset="UTF-8">
+  <meta name="color-scheme" content="dark light" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>
     <%= title %> - Mini message board | DiegoGo69
   </title>
+  <link rel="stylesheet" href="/css/modern-normalize.css">
+  <link rel="stylesheet" href="/css/styles.css">
 </head>
 
 <body>
   <header>
+    <h1>Mini messageboard</h1>
     <nav>
       <ul>
         <li>
@@ -26,7 +30,7 @@
     <%- layMainContent %>
   </main>
   <footer>
-    <p>&copy; <%= new Date().getFullYear() %> My Express App</p>
+    <p>&copy; <%= new Date().getFullYear() %> My Express App - <a href="https://github.com/diegogo69" target="_blank" noopener noreferrer>DiegoGo69</a></p>
   </footer>
 </body>
 

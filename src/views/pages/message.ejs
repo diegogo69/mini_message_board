@@ -1,13 +1,18 @@
-<h2>Message</h2>
-<button>
-  <a href="/messages">Go back</a>
-</button>
-<section>
-  <h3>User: <%= message.user %>
-  </h3>
-  <p>
-    <%= message.text %>
-  </p>
-  <p>Sent on: <%= message.added.toLocaleString() %>
-  </p>
+<section id="message">
+  <div class="message-header">
+    <h2>Message</h2>
+    <button>
+      <a href="/messages">Go back</a>
+    </button>
+  </div>
+
+  <div class="message-content">
+    <h3>User: <%= message.user %>
+    </h3>
+    <p>
+      <%= message.text %>
+    </p>
+    <span><strong>Sent on:</strong> <%= message.added.toLocaleString() %>
+    </span>
+  </div>
 </section>
